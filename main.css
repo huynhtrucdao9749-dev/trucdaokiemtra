@@ -1,0 +1,430 @@
+/* Ảnh nền chính */
+.hero {
+  position: relative;            /* Cho phép dùng absolute bên trong */
+  text-align: center;            /* Căn giữa chữ */
+  background-image: url("anhnen1.jpg"); /* Ảnh nền */
+  background-size: cover;        /* Ảnh phủ toàn khung */
+  background-position: center;   /* Ảnh nằm giữa */
+  height: 400px;                 /* Chiều cao hero */
+  color: white;                  /* Màu chữ trắng */
+}
+
+.hero-text {
+  position: absolute;            /* Định vị tự do */
+  top: 40%;                      
+  left: 50%;                     
+  transform: translate(-50%, -50%); /* Căn giữa tuyệt đối */
+}
+
+.hero-text h1 {
+  font-size: 36px;               /* Kích thước chữ lớn */
+  font-weight: bold;             /* Chữ đậm */
+}
+
+.hero-text button {
+  margin-top: 20px;              /* Cách trên 20px */
+  padding: 10px 20px;            /* Khoảng cách trong nút */
+  background-color: rgba(255, 255, 255, 0.9); /* Nền trắng mờ */
+  border: none;                  /* Không viền */
+  font-weight: bold;             /* Chữ đậm */
+  cursor: pointer;               /* Trỏ chuột */
+  transition: 0.3s;              /* Hiệu ứng hover */
+}
+
+.hero-text button:hover {
+  background-color: #ffcc00;     /* Màu vàng khi hover */
+}
+
+/* Ba khối nội dung bên dưới */
+.sections {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);     /* Căn giữa toàn bộ 3 khối */
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+
+  width: 70%;                       /* Thu nhỏ giống mẫu */
+  background-color: rgba(0,0,0,0.5);
+}
+
+/* Từng box */
+.box {/* Ảnh nền chính */
+.hero {
+  position: relative;            /* Cho phép dùng absolute bên trong */
+  text-align: center;            /* Căn giữa chữ */
+  background-image: url("anhnen1.jpg"); /* Ảnh nền */
+  background-size: cover;        /* Ảnh phủ toàn khung */
+  background-position: center;   /* Ảnh nằm giữa */
+  height: 400px;                 /* Chiều cao hero */
+  color: white;                  /* Màu chữ trắng */
+}
+
+.hero-text {
+  position: absolute;            /* Định vị tự do */
+  top: 40%;                      
+  left: 50%;                     
+  transform: translate(-50%, -50%); /* Căn giữa tuyệt đối */
+}
+
+.hero-text h1 {
+  font-size: 36px;               /* Kích thước chữ lớn */
+  font-weight: bold;             /* Chữ đậm */
+}
+
+.hero-text button {
+  margin-top: 20px;              /* Cách trên 20px */
+  padding: 10px 20px;            /* Khoảng cách trong nút */
+  background-color: rgba(255, 255, 255, 0.9); /* Nền trắng mờ */
+  border: none;                  /* Không viền */
+  font-weight: bold;             /* Chữ đậm */
+  cursor: pointer;               /* Trỏ chuột */
+  transition: 0.3s;              /* Hiệu ứng hover */
+}
+
+.hero-text button:hover {
+  background-color: #ffcc00;     /* Màu vàng khi hover */
+}
+
+/* Ba khối nội dung bên dưới */
+.sections {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);     /* Căn giữa toàn bộ 3 khối */
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+
+  width: 70%;                       /* Thu nhỏ giống mẫu */
+  background-color: rgba(0,0,0,0.5);
+}
+
+/* Từng box */
+.box {
+  width: 33.3%;
+  padding: 20px 10px;
+  background-color: #001a66;      /* ⭐ Nền xanh đậm giống ảnh mẫu */
+  border-right: 1px solid rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+.box:last-child {
+  border-right: none;
+}
+
+.box:hover {
+  background-color: rgba(255,165,0,0.7);
+}
+
+.box h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.box p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Nút trong các khối */
+.box-btn {
+  margin-top: 15px;               /* Khoảng cách giữa nội dung và nút */
+  padding: 10px 20px;             /* Kích thước nút */
+  background-color: #ffcc00;      /* Màu nền vàng */
+  color: white;                   /* Màu chữ trắng */
+  border: none;                   /* Không có viền */
+  border-radius: 5px;             /* Bo góc nhẹ */
+  cursor: pointer;                /* Con trỏ thành tay khi hover */
+  transition: 0.3s;                /* Hiệu ứng mượt khi hover */
+}
+
+.box-btn:hover {
+  background-color: #ff9900;      /* Màu cam khi hover */
+}
+
+/* OUR MAIN COURSES */
+.courses {
+  width: 100%;                   /* Chiều ngang full */
+  padding: 50px 0;               /* Cách trên dưới */
+  background-color: #ffffff;     
+}
+
+.courses h2 {
+  font-size: 28px;               /* Size tiêu đề */
+  font-weight: bold;             /* Chữ đậm */
+  margin-left: 40px;             
+  margin-bottom: 30px;           /* Khoảng cách dưới */
+}
+
+.course-container {
+	display: flex;                 /* Các course nằm ngang */
+  justify-content: space-evenly; /* Chia đều khoảng cách */
+  flex-wrap: wrap;               /* Xuống dòng khi nhỏ */
+  gap: 30px;                     /* Khoảng cách giữa các box */
+  padding: 0 40px;               /* Lề trái phải */
+}
+
+.course-box {
+  width: 30%;                    /* Chiếm 30% chiều ngang */
+  min-width: 280px;              /* Không nhỏ hơn 280px */
+  background: white;             /* Nền trắng */
+  border-radius: 8px;            /* Bo góc nhẹ */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Đổ bóng */
+  overflow: hidden;              /* Ảnh không tràn */
+  padding-bottom: 20px;          /* Khoảng cách dưới */
+  text-align: center;            /* Căn giữa */
+}
+
+.course-box img {
+  width: 100%;                   /* Ảnh full box */
+  height: 180px;                 /* Chiều cao ảnh */
+  object-fit: cover;             /* Cắt ảnh đẹp */
+}
+
+.course-box h3 {
+  margin: 15px 0 5px;            /* Khoảng cách trên dưới */
+  font-size: 20px;               /* Size chữ */
+}
+
+.course-box p {
+  padding: 0 15px;               /* Lề trái phải */
+  font-size: 14px;               /* Size chữ nhỏ */
+  color: #444;                   /* Màu ghi */
+  margin-bottom: 15px;           /* Cách dưới */
+}
+
+.course-box button {
+  padding: 8px 20px;             /* Kích thước nút */
+  background-color: #ff6600;     /* Nền cam */
+  color: white;                  /* Chữ trắng */
+  border: none;                  /* Không viền */
+  border-radius: 3px;            /* Bo góc nhẹ */
+  cursor: pointer;               /* Con trỏ dạng tay */
+  transition: 0.3s;              /* Hover mượt */
+
+  margin-left: 15px;             /* Căn nút sang trái */
+  display: block;                /* Đặt nút thành block cho căn trái */
+  text-align: left;              /* Chữ trong nút căn trái */
+}
+
+.course-box button:hover {
+  background-color: #ff9933;     /* Đổi màu khi hover */
+}
+/* Căn trái nội dung trong box khóa học */
+.course-box h3 {
+  text-align: left;
+  margin-left: 15px;
+}
+
+.course-box p {
+  text-align: left;
+}
+
+/* Phần giảng viên */
+.lecturers {
+  background-color: #f4f4f4;
+  padding: 50px 0;
+  
+  text-align: center;
+}
+
+.lecturer-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;              /* Tăng khoảng cách giữa các giảng viên */
+  flex-wrap: nowrap;      /* Giữ 4 người nằm trên 1 hàng giống ảnh mẫu */
+}
+
+/* Từng giảng viên */
+.lecturer {
+  text-align: center;
+  width: 220px;           /* Tăng size để ảnh lớn hơn */
+}
+
+/* Ảnh giảng viên — không khung, không bo góc, không bóng */
+.lecturer img {
+  width: 220px;          
+  height: 220px;
+  object-fit: cover;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  margin-bottom: 15px;
+}
+
+/* Tên */
+.lecturer h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+/* Rating (ngôi sao) */
+.lecturer .rating {
+  font-size: 18px;
+  color: gold;
+}
+
+/* Căn trái tiêu đề Our Skilled Lecturers */
+.lecturers h2 {
+  text-align: left;
+  margin-left: 40px;
+}
+
+  width: 33.3%;
+  padding: 20px 10px;
+  background-color: rgba(0,0,0,0.5);
+   background-color: #001a66;      /* ⭐ Nền xanh đậm giống ảnh mẫu */
+  border-right: 1px solid rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+.box:last-child {
+  border-right: none;
+}
+
+.box:hover {
+  background-color: rgba(255,165,0,0.7);
+}
+
+.box h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.box p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+
+/* OUR MAIN COURSES */
+.courses {
+  width: 100%;                   /* Chiều ngang full */
+  padding: 50px 0;               /* Cách trên dưới */
+  background-color: #ffffff;     
+}
+
+.courses h2 {
+  font-size: 28px;               /* Size tiêu đề */
+  font-weight: bold;             /* Chữ đậm */
+  margin-left: 40px;             
+  margin-bottom: 30px;           /* Khoảng cách dưới */
+}
+
+.course-container {
+	display: flex;                 /* Các course nằm ngang */
+  justify-content: space-evenly; /* Chia đều khoảng cách */
+  flex-wrap: wrap;               /* Xuống dòng khi nhỏ */
+  gap: 30px;                     /* Khoảng cách giữa các box */
+  padding: 0 40px;               /* Lề trái phải */
+}
+
+.course-box {
+  width: 30%;                    /* Chiếm 30% chiều ngang */
+  min-width: 280px;              /* Không nhỏ hơn 280px */
+  background: white;             /* Nền trắng */
+  border-radius: 8px;            /* Bo góc nhẹ */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Đổ bóng */
+  overflow: hidden;              /* Ảnh không tràn */
+  padding-bottom: 20px;          /* Khoảng cách dưới */
+  text-align: center;            /* Căn giữa */
+}
+
+.course-box img {
+  width: 100%;                   /* Ảnh full box */
+  height: 180px;                 /* Chiều cao ảnh */
+  object-fit: cover;             /* Cắt ảnh đẹp */
+}
+
+.course-box h3 {
+  margin: 15px 0 5px;            /* Khoảng cách trên dưới */
+  font-size: 20px;               /* Size chữ */
+}
+
+.course-box p {
+  padding: 0 15px;               /* Lề trái phải */
+  font-size: 14px;               /* Size chữ nhỏ */
+  color: #444;                   /* Màu ghi */
+  margin-bottom: 15px;           /* Cách dưới */
+}
+
+.course-box button {
+  padding: 8px 20px;             /* Kích thước nút */
+  background-color: #ff6600;     /* Nền cam */
+  color: white;                  /* Chữ trắng */
+  border: none;                  /* Không viền */
+  border-radius: 3px;            /* Bo góc nhẹ */
+  cursor: pointer;               /* Con trỏ dạng tay */
+  transition: 0.3s;              /* Hover mượt */
+
+  margin-left: 15px;             /* Căn nút sang trái */
+  display: block;                /* Đặt nút thành block cho căn trái */
+  text-align: left;              /* Chữ trong nút căn trái */
+}
+
+.course-box button:hover {
+  background-color: #ff9933;     /* Đổi màu khi hover */
+}
+/* Căn trái nội dung trong box khóa học */
+.course-box h3 {
+  text-align: left;
+  margin-left: 15px;
+}
+
+.course-box p {
+  text-align: left;
+}
+
+
+/* Phần giảng viên */
+.lecturers {
+  background-color: #f4f4f4;
+  padding: 50px 0;
+  
+  text-align: center;
+}
+
+.lecturer-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;              /* Tăng khoảng cách giữa các giảng viên */
+  flex-wrap: nowrap;      /* Giữ 4 người nằm trên 1 hàng giống ảnh mẫu */
+}
+
+/* Từng giảng viên */
+.lecturer {
+  text-align: center;
+  width: 220px;           /* Tăng size để ảnh lớn hơn */
+}
+
+/* Ảnh giảng viên — không khung, không bo góc, không bóng */
+.lecturer img {
+  width: 220px;          
+  height: 220px;
+  object-fit: cover;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  margin-bottom: 15px;
+}
+
+/* Tên */
+.lecturer h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+/* Rating (ngôi sao) */
+.lecturer .rating {
+  font-size: 18px;
+  color: gold;
+}
+/* Căn trái tiêu đề Our Skilled Lecturers */
+.lecturers h2 {
+  text-align: left;
+  margin-left: 40px;
+}

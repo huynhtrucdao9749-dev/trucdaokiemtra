@@ -1,0 +1,70 @@
+* {
+  margin: 0;                /* Xóa khoảng cách ngoài mặc định */
+  padding: 0;               /* Xóa khoảng cách trong mặc định */
+  box-sizing: border-box;   /* Tính kích thước theo border-box, dễ thiết kế */
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;   /* Đặt font chữ chính của trang */
+}
+
+/* Thanh menu */
+.navbar {
+  background-color: #001a66;            /* Màu nền xanh đậm */
+  color: white;                         /* Màu chữ mặc định */
+  display: flex;                        /* Sắp xếp các phần tử theo hàng ngang */
+  align-items: center;                  /* Canh giữa theo chiều dọc */
+  justify-content: space-between;       /* Giãn cách hai đầu: logo trái - menu giữa - nút phải */
+  padding: 10px 40px;                   /* Khoảng cách trong navbar */
+}
+
+/* Logo + tên khoa */
+.logo {
+  display: inline-flex;                 /* Hiển thị dạng flex nhưng không chiếm toàn dòng */
+  align-items: center;                  /* Canh giữa logo và chữ theo chiều dọc */
+}
+
+.logo img {
+  width: 40px;                          /* Chiều rộng logo */
+  height: 40px;                         /* Chiều cao logo */
+  margin-right: 10px;                   /* Cách chữ bên phải */
+}
+
+.logo span {
+  font-size: 18px;                      /* Cỡ chữ ACADEMCS */
+  font-weight: bold;                    /* Chữ đậm */
+}
+
+/* Menu giữa */
+.menu {
+  display: flex;                        /* Các mục menu nằm ngang */
+  gap: 25px;                            /* Khoảng cách giữa các mục menu */
+}
+
+.menu a {
+  text-decoration: none;                /* Bỏ gạch chân */
+  color: white;                         /* Màu chữ */
+  font-weight: 500;                     /* Độ đậm trung bình */
+  font-size: 16px;                      /* Cỡ chữ */
+  transition: 0.3s;                     /* Hiệu ứng mượt khi hover */
+}
+
+.menu a:hover {
+  color: #ffcc00;                       /* Đổi màu vàng khi hover */
+}
+
+/* Nút Apply */
+.apply-btn {
+  background-color: #ff6600;            /* Màu nền cam */
+  color: white;                         /* Màu chữ */
+  padding: 8px 15px;                    /* Khoảng cách trong nút */
+  border-radius: 3px;                   /* Bo tròn nhẹ góc */
+  font-weight: bold;                    /* Chữ đậm */
+  text-decoration: none;                /* Không gạch chân */
+  transition: 0.3s;                     /* Hiệu ứng hover mượt */
+}
+
+.apply-btn:hover {
+  background-color: #ff9933;            /* Màu cam nhạt khi hover */
+}
+
